@@ -1,0 +1,204 @@
+{
+  "companies": [
+    {
+      "id": 1,
+      "name": "TechCorp Solutions",
+      "industry": "Technology",
+      "location": "San Francisco, CA",
+      "size": "1000-5000",
+      "founded": 2010,
+      "description": "Leading provider of enterprise software solutions.",
+      "website": "https://techcorp.com"
+    },
+    {
+      "id": 2,
+      "name": "GreenEnergy Inc",
+      "industry": "Energy",
+      "location": "Austin, TX",
+      "size": "500-1000",
+      "founded": 2015,
+      "description": "Renewable energy solutions for modern businesses.",
+      "website": "https://greenenergy.com"
+    },
+    {
+      "id": 3,
+      "name": "HealthPlus Medical",
+      "industry": "Healthcare",
+      "location": "Boston, MA",
+      "size": "5000+",
+      "founded": 2005,
+      "description": "Comprehensive healthcare services and medical technology.",
+      "website": "https://healthplus.com"
+    },
+    {
+      "id": 4,
+      "name": "FinSecure Bank",
+      "industry": "Finance",
+      "location": "New York, NY",
+      "size": "10000+",
+      "founded": 1998,
+      "description": "Trusted financial services and banking solutions.",
+      "website": "https://finsecure.com"
+    },
+    {
+      "id": 5,
+      "name": "EduTech Innovations",
+      "industry": "Education",
+      "location": "Seattle, WA",
+      "size": "100-500",
+      "founded": 2018,
+      "description": "Revolutionizing education through technology.",
+      "website": "https://edutech.com"
+    },
+    {
+      "id": 6,
+      "name": "AutoDrive Systems",
+      "industry": "Automotive",
+      "location": "Detroit, MI",
+      "size": "5000+",
+      "founded": 2012,
+      "description": "Advanced automotive technology and self-driving systems.",
+      "website": "https://autodrive.com"
+    },
+    {
+      "id": 7,
+      "name": "RetailHub",
+      "industry": "Retail",
+      "location": "Chicago, IL",
+      "size": "1000-5000",
+      "founded": 2008,
+      "description": "Omnichannel retail solutions and e-commerce platforms.",
+      "website": "https://retailhub.com"
+    },
+    {
+      "id": 8,
+      "name": "FoodFresh Market",
+      "industry": "Food & Beverage",
+      "location": "Portland, OR",
+      "size": "500-1000",
+      "founded": 2016,
+      "description": "Organic and sustainable food products.",
+      "website": "https://foodfresh.com"
+    },
+    {
+      "id": 9,
+      "name": "BuildRight Construction",
+      "industry": "Construction",
+      "location": "Denver, CO",
+      "size": "100-500",
+      "founded": 2014,
+      "description": "Commercial and residential construction services.",
+      "website": "https://buildright.com"
+    },
+    {
+      "id": 10,
+      "name": "MediaWorks Studio",
+      "industry": "Media & Entertainment",
+      "location": "Los Angeles, CA",
+      "size": "500-1000",
+      "founded": 2019,
+      "description": "Creative media production and entertainment services.",
+      "website": "https://mediaworks.com"
+    },
+    {
+      "id": 11,
+      "name": "InnoSoft Labs",
+      "industry": "Technology",
+      "location": "San Francisco, CA",
+      "size": "200-1000",
+      "founded": 2013,
+      "description": "Cloud and AI-driven enterprise solutions.",
+      "website": "https://innosoftlabs.com"
+    },
+    {
+      "id": 12,
+      "name": "SolarNext Power",
+      "industry": "Energy",
+      "location": "Austin, TX",
+      "size": "1000-5000",
+      "founded": 2017,
+      "description": "Solar panel manufacturing and clean power services.",
+      "website": "https://solarnext.com"
+    },
+    {
+      "id": 13,
+      "name": "CareWell Clinics",
+      "industry": "Healthcare",
+      "location": "Boston, MA",
+      "size": "1000-5000",
+      "founded": 2011,
+      "description": "Community-based healthcare clinics with modern facilities.",
+      "website": "https://carewellclinics.com"
+    },
+    {
+      "id": 14,
+      "name": "MetroBank Group",
+      "industry": "Finance",
+      "location": "New York, NY",
+      "size": "5000+",
+      "founded": 2002,
+      "description": "Global banking services with digital-first solutions.",
+      "website": "https://metrobank.com"
+    },
+    {
+      "id": 15,
+      "name": "NextLearn Academy",
+      "industry": "Education",
+      "location": "Seattle, WA",
+      "size": "200-1000",
+      "founded": 2020,
+      "description": "Online learning platform with AI tutors.",
+      "website": "https://nextlearn.com"
+    },
+    {
+      "id": 16,
+      "name": "DriveTech Motors",
+      "industry": "Automotive",
+      "location": "Detroit, MI",
+      "size": "1000-5000",
+      "founded": 2009,
+      "description": "Electric and hybrid automotive innovations.",
+      "website": "https://drivetech.com"
+    },
+    {
+      "id": 17,
+      "name": "ShopEase",
+      "industry": "Retail",
+      "location": "Chicago, IL",
+      "size": "500-1000",
+      "founded": 2013,
+      "description": "Smart retail solutions for small and medium businesses.",
+      "website": "https://shopease.com"
+    },
+    {
+      "id": 18,
+      "name": "PureHarvest Foods",
+      "industry": "Food & Beverage",
+      "location": "Portland, OR",
+      "size": "200-1000",
+      "founded": 2019,
+      "description": "Farm-to-table organic food distribution.",
+      "website": "https://pureharvest.com"
+    },
+    {
+      "id": 19,
+      "name": "Skyline Builders",
+      "industry": "Construction",
+      "location": "Denver, CO",
+      "size": "500-1000",
+      "founded": 2012,
+      "description": "Innovative urban infrastructure and residential projects.",
+      "website": "https://skylinebuilders.com"
+    },
+    {
+      "id": 20,
+      "name": "Visionary Films",
+      "industry": "Media & Entertainment",
+      "location": "Los Angeles, CA",
+      "size": "1000-5000",
+      "founded": 2015,
+      "description": "Award-winning film production and digital streaming content.",
+      "website": "https://visionaryfilms.com"
+    }
+  ]
+}
